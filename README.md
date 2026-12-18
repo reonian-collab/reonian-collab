@@ -1,16 +1,27 @@
-## Hi there 👋
+# 정종균 · James Jung
 
-<!--
-**reonian-collab/reonian-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise AI · Pre-sales · Agent Workflow Design**
 
-Here are some ideas to get you started:
+기업이 AI로 무엇을 할 수 있는지보다, **어떤 일을 AI에 맡기고 어디서 사람이 판단해야 하는지**를 설계합니다. 고객 요구를 실제 업무 흐름으로 풀고, 시연과 검증을 통해 적용 범위를 정합니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 제가 다루는 문제
+
+- **프리세일즈 설계** · 고객이 실제로 원하는 것과 제안할 기능을 구분합니다. 제안요청서(RFP)의 요구사항을 시연과 검증 항목으로 바꿉니다.
+- **업무 Agent 기획** · AI가 자료 조사와 초안을 맡고, 담당자가 검토와 실행을 통제하는 흐름을 설계합니다.
+- **기업 AI 검증** · 검색·RAG의 답변 근거, 접근 권한, 실패 시 대응을 먼저 확인합니다.
+
+## 설계 예시 · 프리세일즈 요청에 AI를 어디까지 쓸까?
+
+> **가상 사례** · 고객이 제안요청서를 보내며 “현재 환경에 적용 가능한지 알려 달라”고 요청했습니다.
+
+1. **AI가 준비합니다.** 요구사항과 원문 근거를 정리하고, 지원 여부가 불분명한 항목은 확인 질문으로 남깁니다.
+2. **담당자가 판단합니다.** 제안 범위·공수·답변 초안을 검토합니다. 근거가 없는 기능은 가능하다고 쓰지 않습니다.
+3. **승인 후 실행합니다.** 고객 회신과 내부 티켓 등록은 승인된 내용만 반영합니다.
+
+이 흐름에서 먼저 확인할 것은 **근거가 원문으로 연결되는지**, **최신 문서를 썼는지**, **승인 전에는 외부로 아무것도 나가지 않는지**입니다.
+
+---
+
+*I design enterprise AI workflows that turn customer requirements into testable proposals and keep people in charge of consequential decisions.*
